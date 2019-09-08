@@ -1,3 +1,3 @@
-![Data MIning pic](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi2r-yB2MHkAhUOSo8KHbMvBr0QjRx6BAgBEAQ&url=https%3A%2F%2Fpixabay.com%2Fvectors%2Fa-i-ai-anatomy-2729773%2F&psig=AOvVaw1VMCLyLtBOUYI60vOY99Ih&ust=1568047950758315)
+![Data MIning pic](https://cdn.pixabay.com/photo/2017/09/08/19/04/a-2729773_960_720.png)
 
 Welcome to the Data-Mining-Lab wiki !
